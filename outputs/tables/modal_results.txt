@@ -1,0 +1,51 @@
+
+SEISMOBUILD ADVANCED
+MODAL ANALYSIS
+==================================================
+
+MODEL: Regular
+----------------------------------------
+Storey stiffness (MN/m):
+[150. 150. 150. 150. 150.]
+
+Natural periods:
+Mode 1: 0.76470 seconds
+Mode 2: 0.26197 seconds
+Mode 3: 0.16618 seconds
+Mode 4: 0.12936 seconds
+Mode 5: 0.11342 seconds
+
+First mode shape:
+[-0.00040044 -0.00076843 -0.00107418 -0.00129289 -0.00140687]
+
+MODEL: Soft Storey
+----------------------------------------
+Storey stiffness (MN/m):
+[ 75. 150. 150. 150. 150.]
+
+Natural periods:
+Mode 1: 0.89521 seconds
+Mode 2: 0.29104 seconds
+Mode 3: 0.17563 seconds
+Mode 4: 0.13237 seconds
+Mode 5: 0.11405 seconds
+
+First mode shape:
+[0.00060418 0.00087055 0.00108546 0.0012362  0.00131387]
+
+MODEL: Vertical Irregularity
+----------------------------------------
+Storey stiffness (MN/m):
+[150.  150.   97.5 150.  150. ]
+
+Natural periods:
+Mode 1: 0.80708 seconds
+Mode 2: 0.26950 seconds
+Mode 3: 0.17825 seconds
+Mode 4: 0.13035 seconds
+Mode 5: 0.11989 seconds
+
+First mode shape:
+[-0.00035482 -0.00068384 -0.0011135  -0.0013118  -0.00141469]
+
+Modal analysis completed.
